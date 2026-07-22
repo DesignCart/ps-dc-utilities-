@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>dc_utilities</name>
+    <displayName><![CDATA[Design Cart Utilities]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Komponenty UI (Tabs, Accordions, Featured boxes) za pomocą shortcode w treściach CMS, produktów i kategorii.]]></description>
+    <author><![CDATA[Design Cart]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>

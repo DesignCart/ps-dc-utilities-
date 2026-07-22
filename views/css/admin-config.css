@@ -1,0 +1,187 @@
+/**
+ * Design Cart Utilities — Admin config styles
+ *
+ * @author    Paweł Nosko
+ * @company   Design Cart
+ * @website   https://www.designcart.pl
+ */
+
+.dc-ut-admin {
+  display: grid;
+  gap: 16px;
+}
+
+.dc-ut-admin .btn-primary {
+  background-color: #1ea28b;
+  border-color: #1ea28b;
+}
+.dc-ut-admin .btn-primary:hover,
+.dc-ut-admin .btn-primary:focus {
+  background-color: #178a76;
+  border-color: #178a76;
+}
+
+.dc-ut-header {
+  background: linear-gradient(135deg, #178a76 0%, #1ea28b 100%);
+  color: #fff;
+  padding: 20px 24px;
+  border-radius: 14px;
+}
+.dc-ut-header h2 { margin: 0 0 6px; font-size: 24px; color: #fff; }
+.dc-ut-header p { margin: 0; opacity: 0.92; }
+
+.dc-ut-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.dc-ut-tile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  background: #fff;
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.dc-ut-tile:hover,
+.dc-ut-tile.is-active {
+  border-color: #1ea28b;
+  box-shadow: 0 8px 24px rgba(30, 162, 139, 0.18);
+  transform: translateY(-1px);
+  color: #1f2937;
+  text-decoration: none;
+}
+
+.dc-ut-panel {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.dc-ut-panel .panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 14px 16px;
+}
+
+.dc-ut-form {
+  padding: 16px;
+}
+
+.dc-ut-grid-settings {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.dc-ut-field label {
+  display: block;
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #374151;
+}
+
+.dc-ut-color {
+  width: 50px;
+  height: 36px;
+  padding: 2px;
+  cursor: pointer;
+}
+
+.dc-ut-checkbox-field label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.dc-ut-typography-sections {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.dc-ut-typo-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px;
+}
+.dc-ut-typo-card h4 {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.dc-ut-actions {
+  padding-top: 10px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ─── Docs ─── */
+.dc-ut-docs {
+  padding: 16px;
+}
+.dc-ut-docs-intro { margin-bottom: 24px; }
+.dc-ut-docs-intro h3 { margin: 0 0 8px; }
+
+.dc-ut-docs-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.dc-ut-docs-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #f9fafb;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+}
+.dc-ut-docs-header i {
+  transition: transform 0.3s;
+}
+.dc-ut-docs-item.is-open .dc-ut-docs-header i {
+  transform: rotate(180deg);
+}
+
+.dc-ut-docs-body {
+  display: none;
+  padding: 16px;
+}
+.dc-ut-docs-item.is-open .dc-ut-docs-body {
+  display: block;
+}
+
+.dc-ut-docs-body pre {
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  overflow-x: auto;
+  font-size: 13px;
+}
+
+.dc-ut-docs-body table {
+  width: 100%;
+  margin: 12px 0;
+}
+.dc-ut-docs-body table th {
+  background: #f3f4f6;
+}
